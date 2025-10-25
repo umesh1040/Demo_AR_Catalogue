@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AP Tools</title> 
+  <link rel="icon" href="Public/favicon.ico" type="image/x-icon">
+  <!-- 3D Model Viewer -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header-section">
+    <div class="logo-title">
+         <div  >
+     <img src="Public/logo.png" alt="Madéline Logo" class="logo-img">
+        </div>
+        <h1>AP Tools</h1>
+  </div>
+  <p class="p">🏢 A15, Gokul Shirgoan MIDC, Kolhapur</p>
+ </div>
+
+  <div class="content">  <!-- 3D Model Viewer -->
+  <model-viewer id="modelViewer"
+    src=""
+    shadow-intensity="1"
+    ar
+    ar-modes="webxr scene-viewer quick-look"
+      autoplay="false"
+    camera-controls
+    touch-action="pan-y"
+    alt="3D AR Model">
+
+    
+  <button slot="ar-button" id="ar-button">📱 View in your space</button>
+  
+  <div class="slider">
+    <!-- Slider items will be generated dynamically -->
+  </div>
+    <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+  </model-viewer>
+ 
+  <div class="product-list">
+    <!-- Product cards will be dynamically generated here -->
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p>📞 +91 98765 43210</p>
+        <p>📧 info@madeleine.com</p>
+        <p>🏢 Kothrud, Pune</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-links">
+          <a href="https://instagram.com/madeleine" target="_blank"><img src="Public/instagram-logo.png" alt="Instagram" class="social-logo"></a>
+          <a href="https://facebook.com/madeleine" target="_blank"><img src="Public/facebook-logo.png" alt="Facebook" class="social-logo"></a>
+          <a href="https://wa.me/919876543210" target="_blank"><img src="Public/whatsapp-logo.png" alt="WhatsApp" class="social-logo"></a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Hours</h3>
+        <p>Mon - Fri: 8:00 AM - 10:00 PM</p>
+        <p>Sat - Sun: 9:00 AM - 11:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Madéline. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
